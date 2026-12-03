@@ -2043,6 +2043,31 @@ a.contact-value:hover {
     .contact-form {
         padding: 17px;
     }
+
+   /* About Me — Interactive Profile Image */
+
+.profile-image-container {
+    perspective: 900px;
+}
+
+.profile-image-container img {
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    transform-style: preserve-3d;
+    will-change: transform;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .profile-image-container img {
+        cursor: pointer;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .profile-image-container img {
+        transform: none !important;
+        transition: none !important;
+    }
+}
 }
 
 
