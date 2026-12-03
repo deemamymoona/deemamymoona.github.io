@@ -1,5 +1,165 @@
 
 /* =========================================================
+   PORTFOLIO REFINEMENT — TYPOGRAPHY & COLOUR
+   ========================================================= */
+
+:root {
+    --font-body: 'Inter', sans-serif;
+    --font-heading: 'Manrope', sans-serif;
+
+    --color-primary: #2563EB;
+    --color-primary-dark: #1D4ED8;
+    --color-primary-soft: #EFF6FF;
+
+    --color-background: #F7F9FC;
+    --color-surface: #FFFFFF;
+
+    --color-heading: #172033;
+    --color-text: #475569;
+    --color-muted: #64748B;
+
+    --color-border: #E2E8F0;
+}
+
+/* Global typography */
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-background);
+    color: var(--color-text);
+}
+
+h1, h2, h3, h4,
+.name,
+.about-title,
+.experience-title,
+.project-title,
+.skills-category {
+    font-family: var(--font-heading);
+    color: var(--color-heading);
+}
+
+/* Main heading */
+.name {
+    font-weight: 800;
+    letter-spacing: -1.8px;
+}
+
+/* Section headings */
+.about-title {
+    font-weight: 750;
+    letter-spacing: -0.8px;
+}
+
+/* Subtitle and animated role */
+.subtitle {
+    color: var(--color-muted);
+}
+
+.animated-text {
+    color: var(--color-heading);
+}
+
+/* Primary accent */
+.cursor,
+.title-underline,
+.experience-title i,
+.summary-group h4 i {
+    color: var(--color-primary);
+}
+
+.title-underline {
+    background-color: var(--color-primary);
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: var(--color-surface);
+}
+
+.sidebar-item {
+    background-color: #EEF2F7;
+    color: var(--color-muted);
+}
+
+.sidebar-item:hover,
+.sidebar-item.active,
+.sidebar-item.home-icon {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+/* Page background and cards */
+.education-highlight-card,
+.education-summary-card,
+.skills-card,
+.experience-card,
+.project-card,
+.contact-info-card,
+.contact-form,
+.venture-card,
+.bio-section-education {
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+}
+
+/* Body text */
+.bio-section,
+.experience-body,
+.ventures-intro,
+.contact-info-card > p {
+    color: var(--color-text);
+}
+
+/* Links and accent text */
+.edu-card-content .institution,
+.experience-company,
+.experience-card a:not(.btn),
+.publication-doi,
+.project-role,
+.venture-card a {
+    color: var(--color-primary);
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-dark);
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.2);
+}
+
+.btn-secondary {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+    border: 1px solid #DBEAFE;
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-primary);
+    color: white;
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.16);
+}
+
+/* Consistent badge colours */
+.skill-badge,
+.experience-badge,
+.project-badge {
+    background-color: #F1F5F9;
+    border-color: var(--color-border);
+    color: #334155;
+}
+
+/* Focus visibility */
+a:focus-visible,
+button:focus-visible,
+.sidebar-item:focus-visible {
+    outline-color: rgba(37, 99, 235, 0.5);
+}
+
+/* =========================================================
    GLOBAL STYLES
    ========================================================= */
 
