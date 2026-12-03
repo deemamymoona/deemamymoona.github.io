@@ -2286,4 +2286,30 @@ button:focus-visible,
     box-shadow: 0 10px 24px rgba(15, 23, 42, 0.07);
     border-color: #BFDBFE;
 }
+
+   /* Research interest tags */
+.research-interest,
+.research-tag {
+    transition: transform 0.25s ease, background-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.research-interest:hover,
+.research-tag:hover {
+    transform: translateY(-3px);
+    background-color: #EFF6FF;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.10);
+}
+
+/* Skill badges */
+.skill-badge {
+    transition: transform 0.25s ease, background-color 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.skill-badge:hover {
+    transform: translateY(-3px);
+    background-color: #DBEAFE;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.10);
+}
 }
