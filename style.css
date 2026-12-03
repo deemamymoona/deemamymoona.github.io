@@ -2238,164 +2238,241 @@ button:focus-visible,
     }
 }
    
+
 /* =========================================================
-   PORTFOLIO REFINEMENT — TYPOGRAPHY & COLOUR
+   FRESH CITRUS — FINAL COLOUR OVERRIDE
+   Keep this block at the VERY END of style.css
    ========================================================= */
 
 :root {
-    --font-body: 'Inter', sans-serif;
-    --font-heading: 'Manrope', sans-serif;
-
-    --color-primary: #2563EB;
-    --color-primary-dark: #1D4ED8;
-    --color-primary-soft: #EFF6FF;
-
-    --color-background: #F7F9FC;
+    --color-background: #FDF5EC;
     --color-surface: #FFFFFF;
 
-    --color-heading: #172033;
-    --color-text: #475569;
-    --color-muted: #64748B;
+    --color-primary: #419577;
+    --color-primary-dark: #32765D;
+    --color-primary-soft: #EAF4EF;
 
-    --color-border: #E2E8F0;
+    --color-heading: #263B32;
+    --color-text: #52645B;
+    --color-muted: #78877F;
+
+    --color-border: #E8DED2;
+
+    --color-yellow: #F5D649;
+    --color-amber: #F5AB41;
 }
 
-/* Global typography */
+/* Page background and typography */
 body {
-    font-family: var(--font-body);
-    background-color: var(--color-background);
+    background-color: var(--color-background) !important;
     color: var(--color-text);
 }
 
-h1, h2, h3, h4,
 .name,
 .about-title,
+h1, h2, h3, h4,
 .experience-title,
 .project-title,
 .skills-category {
-    font-family: var(--font-heading);
     color: var(--color-heading);
 }
 
-/* Main heading */
-.name {
-    font-weight: 800;
-    letter-spacing: -1.8px;
-}
-
-/* Section headings */
-.about-title {
-    font-weight: 750;
-    letter-spacing: -0.8px;
-}
-
-/* Subtitle and animated role */
-.subtitle {
+.subtitle,
+.about-subtitle {
     color: var(--color-muted);
-}
-
-.animated-text {
-    color: var(--color-heading);
-}
-
-/* Primary accent */
-.cursor,
-.title-underline,
-.experience-title i,
-.summary-group h4 i {
-    color: var(--color-primary);
-}
-
-.title-underline {
-    background-color: var(--color-primary);
 }
 
 /* Sidebar */
 .sidebar {
-    background-color: var(--color-surface);
+    background-color: #FFFDF9;
 }
 
 .sidebar-item {
-    background-color: #EEF2F7;
+    background-color: #F1E8DC;
     color: var(--color-muted);
 }
 
 .sidebar-item:hover,
 .sidebar-item.active,
-.sidebar-item.home-icon {
+.sidebar-item.home-icon,
+.snap-layout .sidebar-item.home-icon:not(.active):hover {
     background-color: var(--color-primary);
-    color: white;
+    color: #FFFFFF;
 }
 
-/* Page background and cards */
+/* Social icons */
+.social-icon:hover,
+.contact-social-link:hover {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: #FFFFFF;
+}
+
+/* Section accents */
+.title-underline {
+    background-color: var(--color-primary);
+}
+
+.cursor {
+    color: var(--color-primary);
+}
+
+/* Cards */
 .education-highlight-card,
 .education-summary-card,
+.bio-section-education,
+.achievements-edu,
+.interest-card,
+.research-interest-card,
 .skills-card,
 .experience-card,
 .project-card,
-.contact-info-card,
-.contact-form,
 .venture-card,
-.bio-section-education {
-    background-color: var(--color-surface);
+.contact-info-card,
+.contact-form {
     border-color: var(--color-border);
 }
 
-/* Body text */
-.bio-section,
-.experience-body,
-.ventures-intro,
-.contact-info-card > p {
-    color: var(--color-text);
+/* Card hover effects */
+.education-highlight-card:hover,
+.interest-card:hover,
+.research-interest-card:hover,
+.venture-card:hover {
+    border-color: var(--color-primary);
 }
 
-/* Links and accent text */
+/* Text accents and links */
 .edu-card-content .institution,
 .experience-company,
-.experience-card a:not(.btn),
+.experience-title i,
 .publication-doi,
 .project-role,
-.venture-card a {
+.venture-card a,
+.experience-card a:not(.btn),
+.summary-group h4 i {
     color: var(--color-primary);
 }
 
 /* Buttons */
 .btn-primary {
     background-color: var(--color-primary);
-    color: white;
+    color: #FFFFFF;
 }
 
 .btn-primary:hover {
     background-color: var(--color-primary-dark);
-    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.2);
 }
 
 .btn-secondary {
-    background-color: var(--color-primary-soft);
-    color: var(--color-primary);
-    border: 1px solid #DBEAFE;
+    background-color: var(--color-yellow);
+    color: var(--color-heading);
 }
 
 .btn-secondary:hover {
-    background-color: var(--color-primary);
-    color: white;
-    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.16);
+    background-color: var(--color-amber);
+    color: var(--color-heading);
 }
 
-/* Consistent badge colours */
+/* Icons */
+.interest-icon,
+.venture-icon {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+}
+
+.project-icon,
+.contact-icon-wrap {
+    background: linear-gradient(
+        135deg,
+        var(--color-primary),
+        var(--color-primary-dark)
+    );
+}
+
+/* Badges */
 .skill-badge,
 .experience-badge,
 .project-badge {
-    background-color: #F1F5F9;
+    background-color: #F8F1E8;
     border-color: var(--color-border);
-    color: #334155;
+    color: #43564B;
 }
 
-/* Focus visibility */
+/* Publication statuses */
+.publication-status {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary-dark);
+    border-color: #C7E1D4;
+}
+
+.publication-status.published {
+    background-color: #FFF8D9;
+    color: #766016;
+    border-color: #EBDC91;
+}
+
+.publication-status.ongoing {
+    background-color: #FFF3DF;
+    color: #8A5A16;
+    border-color: #F5D49C;
+}
+
+/* Current role */
+.role-tag.current-role,
+.current-role {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary-dark);
+    border-color: #C7E1D4;
+}
+
+/* Timeline accents */
+.education-column-left::before {
+    border-left-color: #C7DCCF;
+}
+
+.education-highlight-card::before {
+    background-color: #C7DCCF;
+}
+
+.education-column-left .education-highlight-card:first-child::before {
+    background-color: var(--color-primary);
+}
+
+.education-column-left .education-highlight-card:nth-child(2) {
+    border-color: #A8D2BD;
+    box-shadow: 0 3px 12px rgba(65, 149, 119, 0.12);
+}
+
+.experience-card::before {
+    background-color: var(--color-primary);
+    box-shadow: 0 0 0 4px #FDF5EC;
+}
+
+.experience-content::before {
+    border-left-color: #D7DFD8;
+}
+
+/* Form focus */
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--color-primary);
+}
+
+/* Focus accessibility */
 a:focus-visible,
 button:focus-visible,
 .sidebar-item:focus-visible {
-    outline-color: rgba(37, 99, 235, 0.5);
+    outline-color: rgba(65, 149, 119, 0.5);
 }
+
+/* Scrollbar */
+.snap-section .main-content.about-page {
+    scrollbar-color: #B7D2C3 transparent;
+}
+
+.snap-section .main-content.about-page::-webkit-scrollbar-thumb {
+    background: #B7D2C3;
+}
+
 
 }
