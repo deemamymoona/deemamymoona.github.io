@@ -1,4 +1,527 @@
+
 /* =========================================================
+   EDITORIAL & WARM BLUE — FINAL COLOUR OVERRIDE
+   Keep this block at the VERY END of style.css
+   ========================================================= */
+
+:root {
+    --color-primary: #183B56;
+    --color-primary-dark: #142F45;
+    --color-primary-soft: #E8EFF4;
+
+    --color-secondary: #3679B5;
+    --color-accent: #D8C4A9;
+
+    --color-background: #F5EFE5;
+    --color-surface: #FFFFFF;
+
+    --color-heading: #14213D;
+    --color-text: #465568;
+    --color-muted: #748091;
+
+    --color-border: #E5DDD1;
+}
+
+/* =========================================================
+   PAGE BACKGROUND & TYPOGRAPHY
+   ========================================================= */
+
+body {
+    background-color: var(--color-background) !important;
+    color: var(--color-text);
+}
+
+.name,
+.about-title,
+h1,
+h2,
+h3,
+h4,
+.experience-title,
+.project-title,
+.skills-category {
+    color: var(--color-heading);
+}
+
+.subtitle,
+.about-subtitle {
+    color: var(--color-muted);
+}
+
+.animated-text {
+    color: var(--color-primary);
+}
+
+/* =========================================================
+   SIDEBAR
+   ========================================================= */
+
+.sidebar {
+    background-color: #FFFFFF;
+}
+
+.sidebar-item {
+    background-color: #EAE5DE;
+    color: var(--color-muted);
+}
+
+.sidebar-item:hover,
+.sidebar-item.active,
+.sidebar-item.home-icon,
+.snap-layout .sidebar-item.home-icon:not(.active):hover {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+}
+
+.snap-layout .sidebar-item.home-icon:not(.active) {
+    background-color: #EAE5DE;
+    color: var(--color-muted);
+}
+
+/* =========================================================
+   SOCIAL LINKS
+   ========================================================= */
+
+.social-icon,
+.contact-social-link {
+    background-color: #EAEFF3;
+    color: var(--color-primary);
+    border-color: var(--color-border);
+}
+
+.social-icon:hover,
+.contact-social-link:hover {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: #FFFFFF;
+}
+
+/* =========================================================
+   SECTION ACCENTS
+   ========================================================= */
+
+.title-underline {
+    background-color: var(--color-primary);
+}
+
+.cursor {
+    color: var(--color-secondary);
+}
+
+/* =========================================================
+   ABOUT SECTION
+   ========================================================= */
+
+.info-label {
+    color: var(--color-heading);
+}
+
+.info-value,
+.bio-section {
+    color: var(--color-text);
+}
+
+.profile-image-placeholder {
+    background: linear-gradient(
+        135deg,
+        var(--color-primary),
+        var(--color-secondary)
+    );
+}
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-dark);
+}
+
+.btn-secondary {
+    background-color: var(--color-accent);
+    color: var(--color-heading);
+}
+
+.btn-secondary:hover {
+    background-color: #C7AE8E;
+    color: var(--color-heading);
+}
+
+/* =========================================================
+   SHARED CARDS
+   ========================================================= */
+
+.education-highlight-card,
+.education-summary-card,
+.bio-section-education,
+.achievements-edu,
+.interest-card,
+.research-interest-card,
+.skills-card,
+.experience-card,
+.project-card,
+.venture-card,
+.contact-info-card,
+.contact-form {
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+}
+
+.education-highlight-card:hover,
+.interest-card:hover,
+.research-interest-card:hover,
+.venture-card:hover {
+    border-color: var(--color-secondary);
+}
+
+/* =========================================================
+   EDUCATION
+   ========================================================= */
+
+.edu-card-content h3,
+.bio-section-education h3,
+.achievements-edu h3,
+.education-summary-card h3,
+.summary-group h4 {
+    color: var(--color-heading);
+}
+
+.edu-card-content .institution,
+.info-item-edu .info-value {
+    color: var(--color-secondary);
+}
+
+.edu-card-content .duration,
+.summary-list li,
+.achievement-list-edu li,
+.bio-section-education p {
+    color: var(--color-text);
+}
+
+.info-item-edu .info-label {
+    color: var(--color-heading);
+}
+
+.education-column-left::before {
+    border-left-color: #C4D3DF;
+}
+
+.education-highlight-card::before {
+    background-color: #C4D3DF;
+    box-shadow: 0 0 0 4px var(--color-background);
+}
+
+.education-column-left .education-highlight-card:first-child::before {
+    background-color: var(--color-primary);
+}
+
+.education-column-left .education-highlight-card:nth-child(2) {
+    border-color: #A9C5D9;
+    box-shadow: 0 3px 12px rgba(24, 59, 86, 0.10);
+}
+
+.achievement-list-edu li::before {
+    color: var(--color-secondary);
+}
+
+.mtech-icon {
+    background-color: var(--color-primary);
+}
+
+.btech-icon {
+    background-color: var(--color-secondary);
+}
+
+.summary-group {
+    border-top-color: var(--color-border);
+}
+
+.summary-group h4 i {
+    color: var(--color-secondary);
+}
+
+/* =========================================================
+   RESEARCH INTERESTS
+   ========================================================= */
+
+.interest-card h3,
+.research-interest-card h3 {
+    color: var(--color-heading);
+}
+
+.interest-card p,
+.research-interest-card p {
+    color: var(--color-text);
+}
+
+.interest-icon,
+.venture-icon {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+}
+
+.research-tag {
+    background-color: #EDF3F7;
+    border-color: #D2E0EA;
+    color: var(--color-primary);
+}
+
+/* =========================================================
+   SKILLS
+   ========================================================= */
+
+.skills-category {
+    color: var(--color-heading);
+}
+
+.skill-badge {
+    background-color: #EDF2F5;
+    border-color: var(--color-border);
+    color: var(--color-primary);
+}
+
+/* =========================================================
+   EXPERIENCE
+   ========================================================= */
+
+.experience-content::before {
+    border-left-color: #C4D3DF;
+}
+
+.experience-card::before {
+    background-color: var(--color-secondary);
+    box-shadow: 0 0 0 4px var(--color-background);
+}
+
+.experience-header {
+    border-bottom-color: var(--color-border);
+}
+
+.experience-title {
+    color: var(--color-heading);
+}
+
+.experience-title i,
+.experience-company,
+.experience-card a:not(.btn) {
+    color: var(--color-secondary);
+}
+
+.experience-duration,
+.experience-body,
+.experience-list li {
+    color: var(--color-text);
+}
+
+.experience-body h4,
+.experience-tech h4,
+.contributions-heading {
+    color: var(--color-muted);
+}
+
+.experience-list li::before {
+    color: var(--color-secondary);
+}
+
+.experience-badge {
+    background-color: #EDF2F5;
+    border-color: var(--color-border);
+    color: var(--color-primary);
+}
+
+.role-tag {
+    background-color: #F5F2ED;
+    border-color: var(--color-border);
+    color: var(--color-muted);
+}
+
+.role-tag.current-role,
+.current-role {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+    border-color: #C2D5E2;
+}
+
+/* =========================================================
+   PUBLICATIONS
+   ========================================================= */
+
+.publication-status {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+    border-color: #C2D5E2;
+}
+
+.publication-status.published {
+    background-color: #EDF5EF;
+    color: #356B4B;
+    border-color: #C7DCCB;
+}
+
+.publication-status.ongoing {
+    background-color: #F8F0E3;
+    color: #805B2C;
+    border-color: #E7D4B5;
+}
+
+.publication-doi {
+    color: var(--color-secondary);
+}
+
+/* =========================================================
+   PROJECTS
+   ========================================================= */
+
+.project-title {
+    color: var(--color-heading);
+}
+
+.project-role,
+.project-link:hover {
+    color: var(--color-secondary);
+}
+
+.project-icon {
+    background: linear-gradient(
+        135deg,
+        var(--color-primary),
+        var(--color-secondary)
+    );
+}
+
+.project-link {
+    background-color: #EDF2F5;
+    border-color: var(--color-border);
+    color: var(--color-primary);
+}
+
+.project-link:hover {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: #FFFFFF;
+}
+
+.project-contributions {
+    border-top-color: var(--color-border);
+}
+
+.contributions-list li,
+.project-description {
+    color: var(--color-text);
+}
+
+.contributions-list li::before {
+    color: var(--color-secondary);
+}
+
+.project-badge {
+    background-color: #EDF2F5;
+    border-color: var(--color-border);
+    color: var(--color-primary);
+}
+
+/* =========================================================
+   CREATIVE WORK & VENTURES
+   ========================================================= */
+
+.ventures-intro {
+    color: var(--color-text);
+}
+
+.venture-card h3 {
+    color: var(--color-heading);
+}
+
+.venture-card p {
+    color: var(--color-text);
+}
+
+.venture-card a {
+    color: var(--color-secondary);
+}
+
+/* =========================================================
+   CONTACT
+   ========================================================= */
+
+.contact-info-card h3 {
+    color: var(--color-heading);
+}
+
+.contact-info-card > p {
+    color: var(--color-text);
+}
+
+.contact-icon-wrap {
+    background: linear-gradient(
+        135deg,
+        var(--color-primary),
+        var(--color-secondary)
+    );
+}
+
+.contact-label {
+    color: var(--color-muted);
+}
+
+.contact-value {
+    color: var(--color-heading);
+}
+
+a.contact-value:hover {
+    color: var(--color-secondary);
+}
+
+.form-group label {
+    color: var(--color-heading);
+}
+
+.form-group input,
+.form-group textarea {
+    background-color: #FAF9F6;
+    border-color: var(--color-border);
+    color: var(--color-heading);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--color-secondary);
+    background-color: #FFFFFF;
+}
+
+/* =========================================================
+   FOCUS ACCESSIBILITY & SCROLLBAR
+   ========================================================= */
+
+a:focus-visible,
+button:focus-visible,
+.sidebar-item:focus-visible {
+    outline-color: rgba(54, 121, 181, 0.55);
+}
+
+.snap-section .main-content.about-page {
+    scrollbar-color: #AFC2D1 transparent;
+}
+
+.snap-section .main-content.about-page::-webkit-scrollbar-thumb {
+    background: #AFC2D1;
+}
+
+
+
+
+
+
+
+
+
+
+/* /* =========================================================
    FRESH CITRUS — COLOUR PALETTE
    ========================================================= */
 
@@ -2479,4 +3002,4 @@ button:focus-visible,
 }
 
 
-}
+} */
