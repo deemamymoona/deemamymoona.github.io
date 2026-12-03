@@ -3003,3 +3003,449 @@ button:focus-visible,
 
 
 } */
+
+
+
+/* =========================================================
+   EDITORIAL BLUE + WARM BEIGE
+   FINAL COLOUR OVERRIDE
+   Colour properties only — no layout changes
+   ========================================================= */
+
+:root {
+    --color-background: #F5EFE5;
+    --color-surface: #FFFFFF;
+
+    --color-primary: #183B56;
+    --color-primary-dark: #142F45;
+    --color-primary-soft: #E8EFF4;
+
+    --color-secondary: #3679B5;
+    --color-accent: #D8C4A9;
+
+    --color-heading: #14213D;
+    --color-text: #465568;
+    --color-muted: #748091;
+    --color-border: #E5DDD1;
+}
+
+/* ---------- GLOBAL ---------- */
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+}
+
+h1,
+h2,
+h3,
+h4,
+.name,
+.about-title,
+.edu-card-content h3,
+.experience-title,
+.project-title,
+.venture-card h3,
+.contact-info-card h3 {
+    color: var(--color-heading);
+}
+
+.subtitle,
+.about-subtitle,
+.animated-text,
+.info-value,
+.bio-section,
+.experience-body,
+.project-description,
+.venture-card p,
+.contact-info-card p {
+    color: var(--color-text);
+}
+
+.info-label,
+.institution,
+.duration,
+.experience-company,
+.experience-duration,
+.contact-label,
+.form-group label {
+    color: var(--color-muted);
+}
+
+/* ---------- SIDEBAR ---------- */
+
+.sidebar {
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+}
+
+.sidebar-item {
+    color: var(--color-muted);
+}
+
+.sidebar-item:hover,
+.sidebar-item.active,
+.sidebar-item.home-icon {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+}
+
+/* Preserve the inactive home icon appearance in snap layout */
+.snap-layout .sidebar-item.home-icon:not(.active) {
+    background-color: transparent;
+    color: var(--color-muted);
+}
+
+/* ---------- TITLES AND DECORATIVE ELEMENTS ---------- */
+
+.title-underline {
+    background-color: var(--color-accent);
+}
+
+.cursor {
+    color: var(--color-secondary);
+}
+
+/* ---------- LINKS AND SOCIAL ICONS ---------- */
+
+.social-icon,
+.contact-social-link {
+    color: var(--color-primary);
+    border-color: var(--color-border);
+}
+
+.social-icon:hover,
+.contact-social-link:hover {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+    border-color: var(--color-primary);
+}
+
+a {
+    color: var(--color-secondary);
+}
+
+/* ---------- PROFILE ---------- */
+
+.profile-image-placeholder {
+    background-color: var(--color-primary-soft);
+    border-color: var(--color-border);
+}
+
+/* ---------- BUTTONS ---------- */
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+    border-color: var(--color-primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-dark);
+    color: #FFFFFF;
+    border-color: var(--color-primary-dark);
+}
+
+.btn-secondary {
+    background-color: var(--color-accent);
+    color: var(--color-heading);
+    border-color: var(--color-accent);
+}
+
+.btn-secondary:hover {
+    background-color: #C9B394;
+    color: var(--color-heading);
+    border-color: #C9B394;
+}
+
+/* ---------- EDUCATION ---------- */
+
+.education-highlight-card,
+.education-summary-card {
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+}
+
+.education-highlight-card::before,
+.education-column-left::before,
+.education-column-left .education-highlight-card:first-child::before,
+.education-column-left .education-highlight-card:nth-child(2)::before {
+    background-color: var(--color-secondary);
+}
+
+.edu-card-content h3,
+.summary-group h4 {
+    color: var(--color-heading);
+}
+
+.institution,
+.duration,
+.info-item-edu .info-label {
+    color: var(--color-muted);
+}
+
+.info-item-edu .info-value,
+.summary-list li,
+.achievement-list-edu li {
+    color: var(--color-text);
+}
+
+.bio-section-education {
+    color: var(--color-text);
+}
+
+.summary-group h4 i,
+.mtech-icon,
+.btech-icon {
+    color: var(--color-secondary);
+}
+
+.achievements-edu {
+    border-color: var(--color-border);
+}
+
+.achievement-list-edu li::before {
+    color: var(--color-secondary);
+}
+
+/* ---------- INTERESTS AND RESEARCH ---------- */
+
+.interest-card,
+.research-interest-card {
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+}
+
+.interest-card h3,
+.research-interest-card h3 {
+    color: var(--color-heading);
+}
+
+.interest-card p,
+.research-interest-card p {
+    color: var(--color-text);
+}
+
+.interest-icon {
+    color: var(--color-secondary);
+    background-color: var(--color-primary-soft);
+}
+
+.research-tag {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+    border-color: var(--color-border);
+}
+
+/* ---------- SKILLS ---------- */
+
+.skills-card {
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+}
+
+.skills-category {
+    color: var(--color-heading);
+}
+
+.skill-badge {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+    border-color: var(--color-border);
+}
+
+/* ---------- EXPERIENCE ---------- */
+
+.experience-card {
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+}
+
+.experience-content::before,
+.experience-card::before {
+    background-color: var(--color-secondary);
+}
+
+.experience-header,
+.experience-title {
+    color: var(--color-heading);
+}
+
+.experience-title i {
+    color: var(--color-secondary);
+}
+
+.experience-company,
+.experience-duration {
+    color: var(--color-muted);
+}
+
+.experience-body,
+.experience-list li {
+    color: var(--color-text);
+}
+
+.experience-list li::before {
+    color: var(--color-secondary);
+}
+
+.experience-badge,
+.role-tag {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+    border-color: var(--color-border);
+}
+
+.current-role {
+    background-color: var(--color-accent);
+    color: var(--color-heading);
+}
+
+/* ---------- PUBLICATIONS ---------- */
+
+.publication-status {
+    border-color: var(--color-border);
+}
+
+.published {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+}
+
+.ongoing {
+    background-color: #F5EFE5;
+    color: var(--color-heading);
+}
+
+.publication-doi {
+    color: var(--color-secondary);
+}
+
+/* ---------- PROJECTS ---------- */
+
+.project-card {
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+}
+
+.project-title {
+    color: var(--color-heading);
+}
+
+.project-role {
+    color: var(--color-muted);
+}
+
+.project-icon {
+    color: var(--color-secondary);
+    background-color: var(--color-primary-soft);
+}
+
+.project-link {
+    color: var(--color-secondary);
+}
+
+.project-link:hover {
+    color: var(--color-primary);
+}
+
+.project-contributions {
+    border-color: var(--color-border);
+}
+
+.contributions-heading {
+    color: var(--color-heading);
+}
+
+.contributions-list li,
+.project-description {
+    color: var(--color-text);
+}
+
+.contributions-list li::before {
+    color: var(--color-secondary);
+}
+
+.project-badge {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+    border-color: var(--color-border);
+}
+
+/* ---------- VENTURES ---------- */
+
+.venture-card {
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+}
+
+.venture-card h3 {
+    color: var(--color-heading);
+}
+
+.venture-card p,
+.ventures-intro {
+    color: var(--color-text);
+}
+
+.venture-card a {
+    color: var(--color-secondary);
+}
+
+.venture-icon {
+    color: var(--color-secondary);
+    background-color: var(--color-primary-soft);
+}
+
+/* ---------- CONTACT ---------- */
+
+.contact-info-card {
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+}
+
+.contact-info-card h3 {
+    color: var(--color-heading);
+}
+
+.contact-info-card p,
+.contact-value {
+    color: var(--color-text);
+}
+
+.contact-icon-wrap {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+}
+
+.contact-form {
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+}
+
+.form-group input,
+.form-group textarea {
+    background-color: #FFFFFF;
+    color: var(--color-text);
+    border-color: var(--color-border);
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--color-secondary);
+}
+
+/* ---------- ACCESSIBILITY AND SCROLLBAR ---------- */
+
+*:focus-visible {
+    outline-color: var(--color-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #C9B394;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--color-primary);
+}
+
