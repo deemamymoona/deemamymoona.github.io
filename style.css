@@ -2287,29 +2287,52 @@ button:focus-visible,
     border-color: #BFDBFE;
 }
 
-   /* Research interest tags */
-.research-interest,
-.research-tag {
-    transition: transform 0.25s ease, background-color 0.25s ease,
-                box-shadow 0.25s ease;
+ /* =================================
+   RESEARCH INTERESTS & SKILLS HOVER
+================================= */
+
+.skills-card {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
 }
 
-.research-interest:hover,
-.research-tag:hover {
-    transform: translateY(-3px);
-    background-color: #EFF6FF;
-    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.10);
+.skills-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.07);
+    border-color: #BFDBFE;
 }
 
-/* Skill badges */
+/* Individual skill tags */
+
 .skill-badge {
-    transition: transform 0.25s ease, background-color 0.25s ease,
-                box-shadow 0.25s ease;
+    display: inline-block;
+    transition:
+        transform 0.25s ease,
+        background-color 0.25s ease,
+        color 0.25s ease,
+        box-shadow 0.25s ease;
 }
 
 .skill-badge:hover {
     transform: translateY(-3px);
     background-color: #DBEAFE;
+    color: #1D4ED8;
     box-shadow: 0 4px 10px rgba(37, 99, 235, 0.10);
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    .skills-card,
+    .skill-badge {
+        transition: none;
+    }
+
+    .skills-card:hover,
+    .skill-badge:hover {
+        transform: none;
+    }
 }
 }
