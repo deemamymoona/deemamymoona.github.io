@@ -346,3 +346,81 @@ function initGmailContactForms() {
 }
 
 initGmailContactForms();
+
+// ════════════════════════════════════════════
+// ABOUT ME — INTERACTIVE PROFILE IMAGE
+// ════════════════════════════════════════════
+
+function initProfileImageMotion() {
+    const profileImage = document.querySelector('.about-page .profile-image');
+
+    if (!profileImage || window.matchMedia('(hover: none)').matches) {
+        return;
+    }
+
+    const imageWrapper = profileImage.parentElement;
+
+    imageWrapper.addEventListener('mousemove', function (event) {
+        const rect = imageWrapper.getBoundingClientRect();
+
+        const x = (event.clientX - rect.left) / rect.width;
+        const y = (event.clientY - rect.top) / rect.height;
+
+        const moveX = (x - 0.5) * 16;
+        const moveY = (y - 0.5) * 16;
+
+        profileImage.style.transform =
+            `perspective(800px) translate(${moveX}px, ${moveY}px) rotateY(${(x - 0.5) * 8}deg) rotateX(${(0.5 - y) * 8}deg)`;
+    });
+
+    imageWrapper.addEventListener('mouseleave', function () {
+        profileImage.style.transform =
+            'perspective(800px) translate(0, 0) rotateY(0deg) rotateX(0deg)';
+    });
+}
+
+initProfileImageMotion();
+
+// ════════════════════════════════════════════
+// ABOUT ME — PROFILE IMAGE MOUSE MOVEMENT
+// ════════════════════════════════════════════
+
+function initProfileImageMotion() {
+    const imageContainer = document.querySelector('.profile-image-container');
+    const profileImage = imageContainer?.querySelector('img');
+
+    if (
+        !imageContainer ||
+        !profileImage ||
+        !window.matchMedia('(hover: hover) and (pointer: fine)').matches ||
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    ) {
+        return;
+    }
+
+    imageContainer.addEventListener('mousemove', (event) => {
+        const rect = imageContainer.getBoundingClientRect();
+
+        const x = (event.clientX - rect.left) / rect.width;
+        const y = (event.clientY - rect.top) / rect.height;
+
+        const moveX = (x - 0.5) * 12;
+        const moveY = (y - 0.5) * 12;
+
+        const rotateY = (x - 0.5) * 10;
+        const rotateX = (0.5 - y) * 10;
+
+        profileImage.style.transform = `
+            translate3d(${moveX}px, ${moveY}px, 0)
+            rotateX(${rotateX}deg)
+            rotateY(${rotateY}deg)
+            scale(1.025)
+        `;
+    });
+
+    imageContainer.addEventListener('mouseleave', () => {
+        profileImage.style.transform = 'none';
+    });
+}
+
+initProfileImageMotion();
