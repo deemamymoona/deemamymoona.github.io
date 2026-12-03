@@ -1,425 +1,119 @@
-/* =========================================================
-   PORTFOLIO REFINEMENT — TYPOGRAPHY & COLOUR
-   Keep this block at the VERY END of the CSS file.
-   ========================================================= */
+    .snap-section {
+        padding: 28px 16px 82px;
+    }
 
-:root {
-    --font-body: 'Inter', sans-serif;
-    --font-heading: 'Manrope', sans-serif;
+    .name {
+        font-size: clamp(2.45rem, 12vw, 3.6rem);
+        letter-spacing: -1.5px;
+    }
 
-    --color-primary: #2563EB;
-    --color-primary-dark: #1D4ED8;
-    --color-primary-soft: #EFF6FF;
+    .subtitle {
+        font-size: 1.15rem;
+    }
 
-    --color-background: #F7F9FC;
-    --color-surface: #FFFFFF;
+    .home-description {
+        font-size: .96rem;
+    }
 
-    --color-heading: #172033;
-    --color-text: #475569;
-    --color-muted: #64748B;
+    .about-header {
+        margin-bottom: 22px;
+    }
 
-    --color-border: #E2E8F0;
-}
+    .about-title {
+        font-size: 1.8rem;
+    }
 
-/* Global typography and page colours */
-body {
-    font-family: var(--font-body);
-    background-color: var(--color-background);
-    color: var(--color-text);
-}
+    .info-grid {
+        grid-template-columns: 1fr;
+        gap: 11px;
+    }
 
-h1,
-h2,
-h3,
-h4,
-.name,
-.about-title,
-.experience-title,
-.project-title,
-.skills-category {
-    font-family: var(--font-heading);
-    color: var(--color-heading);
-}
+    .skills-content {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
 
-/* Main heading */
-.name {
-    font-weight: 800;
-    letter-spacing: -1.8px;
-}
+    .skills-card,
+    .education-highlight-card,
+    .education-summary-card,
+    .experience-card,
+    .contact-info-card {
+        padding: 18px;
+    }
 
-/* Section headings */
-.about-title {
-    font-weight: 750;
-    letter-spacing: -0.8px;
-}
+    .experience-content {
+        padding-left: 20px;
+    }
 
-/* Subtitle and animated role */
-.subtitle {
-    color: var(--color-muted);
-}
+    .experience-card::before {
+        left: -20px;
+    }
 
-.animated-text {
-    color: var(--color-heading);
-}
+    .experience-meta-row {
+        flex-direction: column;
+        gap: 8px;
+    }
 
-/* Primary accent */
-.cursor,
-.experience-title i,
-.summary-group h4 i {
-    color: var(--color-primary);
-}
+    .experience-title {
+        font-size: 1rem;
+    }
 
-.title-underline {
-    background-color: var(--color-primary);
-}
+    .cta-buttons {
+        align-items: stretch;
+    }
 
-/* Sidebar */
-.sidebar {
-    background-color: var(--color-surface);
-}
+    .cta-buttons .btn {
+        flex: 1 1 auto;
+    }
 
-.sidebar-item {
-    background-color: #EEF2F7;
-    color: var(--color-muted);
-}
+    .contact-item {
+        align-items: flex-start;
+    }
 
-.sidebar-item:hover,
-.sidebar-item.active,
-.sidebar-item.home-icon {
-    background-color: var(--color-primary);
-    color: #FFFFFF;
-}
-
-.snap-layout .sidebar-item.home-icon:not(.active) {
-    background-color: #EEF2F7;
-    color: var(--color-muted);
-}
-
-/* Social links */
-.social-icon {
-    background-color: #EEF2F7;
-    color: var(--color-muted);
-}
-
-.social-icon:hover {
-    background-color: var(--color-primary);
-    color: #FFFFFF;
-}
-
-/* Page background and cards */
-.education-highlight-card,
-.education-summary-card,
-.skills-card,
-.experience-card,
-.project-card,
-.contact-info-card,
-.contact-form,
-.venture-card,
-.bio-section-education,
-.achievements-edu {
-    background-color: var(--color-surface);
-    border-color: var(--color-border);
-}
-
-/* Body text */
-.bio-section,
-.experience-body,
-.ventures-intro,
-.contact-info-card > p,
-.project-description,
-.bio-section-education p {
-    color: var(--color-text);
-}
-
-/* Links and accent text */
-.edu-card-content .institution,
-.experience-company,
-.experience-card a:not(.btn),
-.publication-doi,
-.project-role,
-.venture-card a {
-    color: var(--color-primary);
-}
-
-/* Buttons */
-.btn-primary {
-    background-color: var(--color-primary);
-    color: #FFFFFF;
-}
-
-.btn-primary:hover {
-    background-color: var(--color-primary-dark);
-    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.2);
-}
-
-.btn-secondary {
-    background-color: var(--color-primary-soft);
-    color: var(--color-primary);
-    border: 1px solid #DBEAFE;
-}
-
-.btn-secondary:hover {
-    background-color: var(--color-primary);
-    color: #FFFFFF;
-    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.16);
-}
-
-/* Consistent badge colours */
-.skill-badge,
-.experience-badge,
-.project-badge {
-    background-color: #F1F5F9;
-    border-color: var(--color-border);
-    color: #334155;
-}
-
-/* Education accents */
-.education-column-left .education-highlight-card:nth-child(2) {
-    border-color: #BFDBFE;
-}
-
-.education-highlight-card:hover {
-    border-color: var(--color-primary);
-}
-
-.education-column-left::before {
-    border-left-color: #CBD5E1;
-}
-
-.education-highlight-card::before {
-    box-shadow: 0 0 0 4px var(--color-background);
-}
-
-/* Research interest cards */
-.interest-card,
-.research-interest-card {
-    background-color: var(--color-surface);
-    border-color: var(--color-border);
-}
-
-.interest-icon {
-    background-color: var(--color-primary-soft);
-    color: var(--color-primary);
-}
-
-.research-tag {
-    background-color: var(--color-primary-soft);
-    border-color: #DBEAFE;
-    color: var(--color-primary-dark);
-}
-
-/* Experience and publication timeline accents */
-.experience-content::before {
-    border-left-color: #CBD5E1;
-}
-
-.experience-card::before {
-    background-color: var(--color-primary);
-    box-shadow: 0 0 0 4px var(--color-background);
-}
-
-.experience-header,
-.project-contributions {
-    border-color: var(--color-border);
-}
-
-/* Publication status */
-.publication-status {
-    background-color: var(--color-primary-soft);
-    color: var(--color-primary-dark);
-    border-color: #BFDBFE;
-}
-
-/* Project styling */
-.project-icon {
-    background: linear-gradient(
-        135deg,
-        var(--color-primary),
-        var(--color-primary-dark)
-    );
-}
-
-.project-link {
-    background-color: #F1F5F9;
-    border-color: var(--color-border);
-}
-
-.project-link:hover {
-    background-color: var(--color-primary);
-    border-color: var(--color-primary);
-    color: #FFFFFF;
-}
-
-/* Venture styling */
-.venture-icon {
-    background-color: var(--color-primary-soft);
-    color: var(--color-primary);
-}
-
-/* Contact styling */
-.contact-icon-wrap {
-    background: linear-gradient(
-        135deg,
-        var(--color-primary),
-        var(--color-primary-dark)
-    );
-}
-
-.contact-social-link {
-    background-color: #F1F5F9;
-    border-color: var(--color-border);
-}
-
-.contact-social-link:hover {
-    background-color: var(--color-primary);
-    border-color: var(--color-primary);
-    color: #FFFFFF;
-}
-
-.form-group input:focus,
-.form-group textarea:focus {
-    border-color: var(--color-primary);
-}
-
-/* =========================================================
-   HOVER EFFECTS
-   ========================================================= */
-
-/* Profile image interaction */
-.profile-image-container {
-    perspective: 900px;
-}
-
-.profile-image-container img {
-    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-    transform-style: preserve-3d;
-    will-change: transform;
-}
-
-@media (hover: hover) and (pointer: fine) {
-    .profile-image-container img {
-        cursor: pointer;
+    .contact-value {
+        font-size: .88rem;
     }
 }
 
-/* Project cards */
-.project-card {
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease,
-        border-color 0.3s ease;
+@media (max-width: 380px) {
+    .sidebar {
+        gap: 3px;
+        padding: 6px;
+    }
+
+    .sidebar-item {
+        width: 32px;
+        height: 32px;
+        flex-basis: 32px;
+        font-size: 12px;
+    }
+
+    .snap-section {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
 }
 
-.project-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
-    border-color: #BFDBFE;
-}
-
-/* Experience, publication and education cards */
-.experience-card,
-.education-highlight-card,
-.education-summary-card {
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease,
-        border-color 0.3s ease;
-}
-
-.experience-card:hover,
-.education-highlight-card:hover,
-.education-summary-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.07);
-    border-color: #BFDBFE;
-}
-
-/* Research interest and skill cards */
-.skills-card {
-    transition:
-        box-shadow 0.3s ease,
-        border-color 0.3s ease;
-}
-
-/* Individual skill and research interest badges */
-.skills-badges .skill-badge {
-    display: inline-flex;
-    cursor: default;
-    transition:
-        background-color 0.25s ease,
-        color 0.25s ease,
-        border-color 0.25s ease,
-        transform 0.25s ease,
-        box-shadow 0.25s ease;
-}
-
-.skills-badges .skill-badge:hover {
-    background-color: var(--color-primary) !important;
-    color: #FFFFFF !important;
-    border-color: var(--color-primary) !important;
-    transform: translateY(-3px);
-    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
-}
-
-/* Venture cards */
-.venture-card {
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease,
-        border-color 0.3s ease;
-}
-
-.venture-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.07);
-    border-color: #BFDBFE;
-}
-
-/* =========================================================
-   FOCUS VISIBILITY
-   ========================================================= */
-
-a:focus-visible,
-button:focus-visible,
-.sidebar-item:focus-visible {
-    outline: 3px solid rgba(37, 99, 235, 0.5);
-    outline-offset: 3px;
-}
-
-/* =========================================================
-   ACCESSIBILITY — REDUCED MOTION
-   Keep this as a separate media query.
-   ========================================================= */
+/* ================= REDUCED MOTION ================= */
 
 @media (prefers-reduced-motion: reduce) {
-
-    html {
+    html,
+    .snap-container {
         scroll-behavior: auto;
     }
 
     *,
     *::before,
     *::after {
-        animation-duration: 0.01ms !important;
+        animation-duration: .01ms !important;
         animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
     }
 
-    .profile-image-container img {
-        transform: none !important;
-        transition: none !important;
-    }
-
-    .project-card:hover,
     .experience-card:hover,
-    .education-highlight-card:hover,
-    .education-summary-card:hover,
-    .venture-card:hover {
-        transform: none;
-    }
-
-    .skills-badges .skill-badge:hover {
+    .social-icon:hover,
+    .contact-social-link:hover,
+    .btn:hover {
         transform: none;
     }
 }
