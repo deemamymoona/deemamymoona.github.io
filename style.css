@@ -2,18 +2,22 @@
    FRESH CITRUS — COLOUR PALETTE
    ========================================================= */
 
-:root {
-    --color-background: #FDF5EC;
+    :root {
+    --color-primary: #183B56;
+    --color-primary-dark: #142F45;
+    --color-primary-soft: #E8EFF4;
+
+    --color-secondary: #3679B5;
+    --color-accent: #D8C4A9;
+
+    --color-background: #F5EFE5;
     --color-surface: #FFFFFF;
-    --color-primary: #419577;
-    --color-primary-dark: #32765D;
-    --color-primary-soft: #EAF4EF;
-    --color-heading: #263B32;
-    --color-text: #52645B;
-    --color-muted: #78877F;
-    --color-border: #E8DED2;
-    --color-yellow: #F5D649;
-    --color-amber: #F5AB41;
+
+    --color-heading: #14213D;
+    --color-text: #465568;
+    --color-muted: #748091;
+
+    --color-border: #E5DDD1;
 }
 
 body {
