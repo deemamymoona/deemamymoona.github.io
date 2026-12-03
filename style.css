@@ -1,119 +1,96 @@
-    .snap-section {
-        padding: 28px 16px 82px;
-    }
+/* =========================================================
+   DEEMA MYMOONA — PORTFOLIO STYLESHEET
+   Consolidated and corrected version
+   ========================================================= */
 
-    .name {
-        font-size: clamp(2.45rem, 12vw, 3.6rem);
-        letter-spacing: -1.5px;
-    }
+/* 1. DESIGN TOKENS AND RESET
+   ========================================================= */
+:root {
+    --font-body: 'Inter', sans-serif;
+    --font-heading: 'Manrope', sans-serif;
 
-    .subtitle {
-        font-size: 1.15rem;
-    }
+    --color-primary: #2563EB;
+    --color-primary-dark: #1D4ED8;
+    --color-primary-soft: #EFF6FF;
+    --color-background: #F7F9FC;
+    --color-surface: #FFFFFF;
+    --color-heading: #172033;
+    --color-text: #475569;
+    --color-muted: #64748B;
+    --color-border: #E2E8F0;
 
-    .home-description {
-        font-size: .96rem;
-    }
-
-    .about-header {
-        margin-bottom: 22px;
-    }
-
-    .about-title {
-        font-size: 1.8rem;
-    }
-
-    .info-grid {
-        grid-template-columns: 1fr;
-        gap: 11px;
-    }
-
-    .skills-content {
-        grid-template-columns: 1fr;
-        gap: 14px;
-    }
-
-    .skills-card,
-    .education-highlight-card,
-    .education-summary-card,
-    .experience-card,
-    .contact-info-card {
-        padding: 18px;
-    }
-
-    .experience-content {
-        padding-left: 20px;
-    }
-
-    .experience-card::before {
-        left: -20px;
-    }
-
-    .experience-meta-row {
-        flex-direction: column;
-        gap: 8px;
-    }
-
-    .experience-title {
-        font-size: 1rem;
-    }
-
-    .cta-buttons {
-        align-items: stretch;
-    }
-
-    .cta-buttons .btn {
-        flex: 1 1 auto;
-    }
-
-    .contact-item {
-        align-items: flex-start;
-    }
-
-    .contact-value {
-        font-size: .88rem;
-    }
+    --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 8px 22px rgba(15, 23, 42, 0.08);
+    --shadow-blue: 0 10px 24px rgba(37, 99, 235, 0.10);
+    --radius-card: 12px;
 }
 
-@media (max-width: 380px) {
-    .sidebar {
-        gap: 3px;
-        padding: 6px;
-    }
-
-    .sidebar-item {
-        width: 32px;
-        height: 32px;
-        flex-basis: 32px;
-        font-size: 12px;
-    }
-
-    .snap-section {
-        padding-left: 12px;
-        padding-right: 12px;
-    }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-/* ================= REDUCED MOTION ================= */
-
-@media (prefers-reduced-motion: reduce) {
-    html,
-    .snap-container {
-        scroll-behavior: auto;
-    }
-
-    *,
-    *::before,
-    *::after {
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: .01ms !important;
-    }
-
-    .experience-card:hover,
-    .social-icon:hover,
-    .contact-social-link:hover,
-    .btn:hover {
-        transform: none;
-    }
+html {
+    scroll-behavior: smooth;
 }
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+h1, h2, h3, h4, .name, .about-title, .experience-title,
+.project-title, .skills-category {
+    color: var(--color-heading);
+    font-family: var(--font-heading);
+}
+
+a {
+    color: inherit;
+}
+
+button, input, textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+body.page-transition-out {
+    opacity: 0;
+    transform: translateY(-8px);
+}
+
+/* 2. SIDEBAR NAVIGATION
+   ========================================================= */
+.sidebar {
+    width: 80px;
+    min-width: 80px;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    background: var(--color-surface);
+    box-shadow: 2px 0 10px rgba(15, 23, 42, 0.05);
+    z-index: 100;
+}
+
+.sidebar-item {
+    position: relative;
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    display: flex;
