@@ -1,4 +1,145 @@
+/* =========================================================
+   FRESH CITRUS — COLOUR PALETTE
+   ========================================================= */
 
+:root {
+    --color-background: #FDF5EC;
+    --color-surface: #FFFFFF;
+    --color-primary: #419577;
+    --color-primary-dark: #32765D;
+    --color-primary-soft: #EAF4EF;
+    --color-heading: #263B32;
+    --color-text: #52645B;
+    --color-muted: #78877F;
+    --color-border: #E8DED2;
+    --color-yellow: #F5D649;
+    --color-amber: #F5AB41;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+}
+
+.sidebar {
+    background-color: #FFFDF9;
+}
+
+.sidebar-item {
+    background-color: #F1E8DC;
+    color: var(--color-muted);
+}
+
+.sidebar-item:hover,
+.sidebar-item.active {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+}
+
+.sidebar-item.home-icon {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+}
+
+.title-underline {
+    background-color: var(--color-primary);
+}
+
+.cursor {
+    color: var(--color-primary);
+}
+
+.education-highlight-card,
+.education-summary-card,
+.bio-section-education,
+.achievements-edu,
+.interest-card,
+.research-interest-card,
+.skills-card,
+.experience-card,
+.project-card,
+.venture-card,
+.contact-info-card,
+.contact-form {
+    border-color: var(--color-border);
+}
+
+.education-highlight-card:hover,
+.interest-card:hover,
+.research-interest-card:hover,
+.venture-card:hover {
+    border-color: var(--color-primary);
+}
+
+.edu-card-content .institution,
+.experience-company,
+.experience-title i,
+.publication-doi,
+.project-role,
+.venture-card a,
+.experience-card a:not(.btn) {
+    color: var(--color-primary);
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: #FFFFFF;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-dark);
+}
+
+.btn-secondary {
+    background-color: var(--color-yellow);
+    color: #263B32;
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-amber);
+    color: #263B32;
+}
+
+.interest-icon,
+.venture-icon {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary);
+}
+
+.project-icon,
+.contact-icon-wrap {
+    background: linear-gradient(
+        135deg,
+        var(--color-primary),
+        var(--color-primary-dark)
+    );
+}
+
+.skill-badge,
+.experience-badge,
+.project-badge {
+    background-color: #F8F1E8;
+    border-color: var(--color-border);
+    color: #43564B;
+}
+
+.publication-status {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary-dark);
+    border-color: #C7E1D4;
+}
+
+.publication-status.published {
+    background-color: #FFF8D9;
+    color: #766016;
+    border-color: #EBDC91;
+}
+
+.role-tag.current-role {
+    background-color: var(--color-primary-soft);
+    color: var(--color-primary-dark);
+    border-color: #C7E1D4;
+}
 /* =========================================================
    GLOBAL STYLES
    ========================================================= */
